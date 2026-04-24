@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0f1a12;
+  --sage-50: #f3f6f1;
+  --sage-100: #e2ebdd;
+  --sage-200: #c4d6bb;
+  --sage-300: #9fbc92;
+  --sage-400: #78a068;
+  --sage-500: #568548;
+  --sage-600: #406a36;
+  --sage-700: #33522c;
+  --sage-800: #2a4124;
+  --sage-900: #1f311c;
+  --purple-accent: #5b4b8a;
+  --cream: #faf7f0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-sage-50: var(--sage-50);
+  --color-sage-100: var(--sage-100);
+  --color-sage-200: var(--sage-200);
+  --color-sage-300: var(--sage-300);
+  --color-sage-400: var(--sage-400);
+  --color-sage-500: var(--sage-500);
+  --color-sage-600: var(--sage-600);
+  --color-sage-700: var(--sage-700);
+  --color-sage-800: var(--sage-800);
+  --color-sage-900: var(--sage-900);
+  --color-purple-accent: var(--purple-accent);
+  --color-cream: var(--cream);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
